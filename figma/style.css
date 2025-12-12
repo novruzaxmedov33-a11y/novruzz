@@ -1,0 +1,314 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+  background: #fff;
+}
+
+
+.hero {
+  min-height: 100vh;
+  position: relative;
+}
+
+
+.nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 30px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+  gap: 20px;
+}
+
+.logo {
+  font-weight: 700;
+}
+
+
+.socials {
+  position: absolute;
+  top: 30px;
+  right: 650px; 
+  display: flex;
+  gap: 12px;
+}
+
+
+.hero-content {
+  display: flex;
+  height: 100vh;
+}
+
+
+.text {
+  width: 40%;
+  padding-left: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.text h1 {
+  font-size: 52px;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.text span {
+  color: #f5b400;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+.text button {
+  width: fit-content;
+  padding: 12px 28px;
+  border: none;
+  background: #000;
+  color: #fff;
+  border-radius: 30px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hero-image {
+  width: 60%;
+  height: 100%;
+  background-image: url("images/car.jpeg");
+ background-size: contain;
+  background-repeat: no-repeat;
+  background-position: right center;
+}
+
+.image-card {
+  position: relative;
+  width: 90%;
+  margin: 40px auto;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.image-card img {
+  width: 100%;
+  display: block;
+}
+
+.image-text {
+  position: absolute;
+  top: 20%;
+  left: 12%;
+  font-family: 'Pacifico', cursive;
+  font-size: 48px;
+  color: #fff;
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+  transform: rotate(-2deg);
+  text-shadow: 0 3px 10px rgba(0,0,0,0.7);
+  max-width: 800px;
+}
+
+
+.wrapper {
+ width: 1100px;
+  margin: 0 auto;
+}
+
+.brand {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.brand img {
+  width: 675px;
+  height: auto;
+}
+
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  border: 1px solid #ddd;
+}
+
+
+.left h2 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.price {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.stats {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+}
+
+.stats strong {
+  font-size: 14px;
+}
+
+.stats span {
+  font-size: 11px;
+  color: #777;
+}
+
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.dark {
+  background: #000;
+  color: #fff;
+  border: none;
+}
+
+.light {
+  background: #fff;
+  border: 1px solid #000;
+}
+
+.right img {
+  width: 220px;
+}
+
+
+.contact-section {
+  min-height: 100vh;
+  background-image: url("images/porsche-front.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+
+
+.contact-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.contact-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  z-index: 2;
+  text-align: center;
+}
+
+
+.contact-content h2 {
+  font-size: 48px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.contact-content p {
+  color: #f5b400;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+
+.btn-light {
+  background: #fff;
+  border: 1px solid #000;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-dark {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.footer {
+  background: #000;
+  color: #fff;
+  padding: 40px 60px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 80px;
+}
+
+
+.footer-social {
+  display: flex;
+  gap: 14px;
+  font-size: 14px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 90px;
+  justify-content: space-between;
+}
+
+.footer-col h4 {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.footer-col p {
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+
